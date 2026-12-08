@@ -2,7 +2,7 @@
 """music.py — describe the music in a video/audio file so Claude can "hear" it.
 
 Run with the skill's own env:
-  ~/.claude/skills/video-frame-review/.venv/bin/python music.py <video_or_audio> <out_dir> [--no-separate] [--cuts 3.2,8.0,...] [--windows 5]
+  ~/.claude/skills/video-lens/.venv/bin/python music.py <video_or_audio> <out_dir> [--no-separate] [--cuts 3.2,8.0,...] [--windows 5]
 
 Steps
   1. ffmpeg -> 44.1k stereo wav
