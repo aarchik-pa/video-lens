@@ -14,7 +14,7 @@ measurements) that Claude reads. Everything runs locally and for free.
 ## Install (macOS)
 ```bash
 git clone https://github.com/aarchik-pa/video-frame-review ~/.claude/skills/video-frame-review
-~/.claude/skills/video-frame-review/setup.sh
+bash ~/.claude/skills/video-frame-review/setup.sh
 ```
 Needs Homebrew. Downloads about 2 GB (Python libraries + speech model).
 
