@@ -1,0 +1,7 @@
+librosa>=0.10
+demucs>=4.0
+torch>=2.2
+torchaudio>=2.2
+transformers>=4.40
+soundfile
+numpy
