@@ -1,5 +1,5 @@
 ---
-name: video-frame-review
+name: video-lens
 description: Watch, read and "listen to" a video — frame by frame, spoken words, and music — then critique it. Use whenever the user asks to watch, check, review, analyse or QA a video/reel/clip/render (mp4, mov, webm, gif) or a video LINK (Instagram, YouTube, etc.); asks to get/extract captions or a transcript; asks about the music, song, BPM, mood or beat sync of a video; asks "how does it look/sound", "check frame N / second X"; or after rendering a video (e.g. Remotion) before showing it to the user.
 ---
 
@@ -7,7 +7,7 @@ description: Watch, read and "listen to" a video — frame by frame, spoken word
 
 Claude can't play video or hear sound. This skill turns a video into **images** (frames, contact sheets, audio pictures) and **text** (transcript, music description, measurements) that Claude reads with the Read tool. Everything runs locally and free; nothing is uploaded.
 
-Tool: `~/.claude/skills/video-frame-review/scripts/vreview.sh` — call it as `V=~/.claude/skills/video-frame-review/scripts/vreview.sh`.
+Tool: `~/.claude/skills/video-lens/scripts/vreview.sh` — call it as `V=~/.claude/skills/video-lens/scripts/vreview.sh`.
 Installed: ffmpeg (no drawtext — timestamps live in file names / `sheets_index.txt`), yt-dlp, whisper.cpp (`models/ggml-small.bin`, multilingual incl. Hindi/Hinglish), chromaprint, and a Python 3.12 env in `.venv/` (librosa, Demucs, transformers CLAP). The CLAP model downloads to `~/.cache/huggingface` on first use (~600 MB).
 
 Write output to the session scratchpad, or `out/review/<name>/` if the user wants to keep it. Never write review files into a project's `public/`.

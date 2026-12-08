@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# One-time setup for the video-frame-review skill (macOS + Homebrew).
+# One-time setup for the video-lens skill (macOS + Homebrew).
 # Installs the command-line tools, a Python 3.12 env with the music models,
 # and the whisper speech model (~465 MB). Total download ~2 GB.
 set -euo pipefail
