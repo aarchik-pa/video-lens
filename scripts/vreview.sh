@@ -147,7 +147,7 @@ case "$cmd" in
               END{ if (s!="") printf "  voice %6.2f–end\n", s }' | tee "$o/vo_phrases.txt" ;;
   audio)  o="${3:-$default_out}"; mkdir -p "$o"
           ffmpeg -v error -y -i "$vid" -filter_complex \
-            "[0:a]asplit[a1][a2];[a1]aformat=channel_layouts=mono,showwavespic=s=1500x260:colors=0xF2A93B[w];[a2]showspectrumpic=s=1500x400:legend=1:scale=log:fscale=log[s];[w]pad=1784:ih:142:0:color=black[w2];[w2][s]vstack" \
+            "[0:a]aresample=48000,asplit[a1][a2];[a1]aformat=channel_layouts=mono,showwavespic=s=1500x260:colors=0xF2A93B[w];[a2]showspectrumpic=s=1500x400:legend=1:scale=log:fscale=log[s];[w]pad=1784:ih:142:0:color=black[w2];[w2][s]vstack" \
             -frames:v 1 "$o/audio.png" && echo "$o/audio.png" ;;
   music)  o="${3:-$default_out}"; shift 3 2>/dev/null || shift $#
           "$SKILL/.venv/bin/python" "$SKILL/scripts/music.py" "$vid" "$o/music" "$@" ;;
